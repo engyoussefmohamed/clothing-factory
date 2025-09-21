@@ -1,0 +1,337 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@clothingfactory.com",
+      "password": "admin123",
+      "name": "مدير النظام",
+      "role": "admin",
+      "phone": "+201234567890",
+      "address": "القاهرة، مصر"
+    },
+    {
+      "id": "2",
+      "email": "customer@example.com",
+      "password": "customer123",
+      "name": "عميل تجريبي",
+      "role": "customer",
+      "phone": "+201987654321",
+      "address": "الإسكندرية، مصر"
+    },
+    {
+      "id": "1aff",
+      "name": "Omar",
+      "email": "omarashrafhelaly59@gmail.com",
+      "password": "123456",
+      "phone": "01030778792",
+      "address": "حلوان",
+      "role": "customer"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "قميص قطني كلاسيكي",
+      "description": "قميص قطني عالي الجودة بتصميم كلاسيكي يناسب جميع المناسبات",
+      "price": 150,
+      "category": "قمصان",
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "أبيض",
+        "أزرق",
+        "رمادي"
+      ],
+      "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400",
+      "stock": 50,
+      "isTrending": true,
+      "createdAt": "2024-01-15"
+    },
+    {
+      "id": "2",
+      "name": "بنطلون جينز",
+      "description": "بنطلون جينز مريح ومتين بتصميم عصري",
+      "price": 200,
+      "category": "بناطيل",
+      "size": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "أزرق داكن",
+        "أسود",
+        "رمادي"
+      ],
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400",
+      "stock": 30,
+      "isTrending": true,
+      "createdAt": "2024-01-10"
+    },
+    {
+      "id": "3",
+      "name": "فستان أنيق",
+      "description": "فستان أنيق ومريح للمناسبات الخاصة",
+      "price": 300,
+      "category": "فساتين",
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "أسود",
+        "أحمر",
+        "أزرق"
+      ],
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400",
+      "stock": 25,
+      "isTrending": false,
+      "createdAt": "2024-01-20"
+    },
+    {
+      "id": "4",
+      "name": "جاكيت شتوي",
+      "description": "جاكيت شتوي دافئ وأنيق للطقس البارد",
+      "price": 400,
+      "category": "جاكيتات",
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "أسود",
+        "بني",
+        "رمادي"
+      ],
+      "image": "https://images.unsplash.com/photo-1706765779494-2705542ebe74?q=80&w=1051&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "stock": 20,
+      "isTrending": true,
+      "createdAt": "2024-01-05"
+    },
+    {
+      "id": "5",
+      "name": "تيشيرت بولو",
+      "description": "تيشيرت بولو مريح للاستخدام اليومي",
+      "price": 120,
+      "category": "تيشيرتات",
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "أبيض",
+        "أزرق",
+        "أخضر",
+        "أسود"
+      ],
+      "image": "https://images.unsplash.com/photo-1625910513413-c23b8bb81cba?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "stock": 60,
+      "isTrending": false,
+      "createdAt": "2024-01-12"
+    },
+    {
+      "id": "6",
+      "name": " بنطلون سويت بانتس",
+      "description": "بنطلون سويت بانس أنيق ومريح",
+      "price": 180,
+      "category": "بناطيل",
+      "size": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "أسود",
+        "زيتي",
+        "رمادي"
+      ],
+      "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400",
+      "stock": 35,
+      "isTrending": true,
+      "createdAt": "2024-01-18"
+    },
+    {
+      "name": "بنطلون جينز",
+      "description": "",
+      "price": 220,
+      "category": "بناطيل",
+      "size": [
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38"
+      ],
+      "colors": [
+        "ازرق",
+        "اسود",
+        "سماوي"
+      ],
+      "image": "https://images.unsplash.com/photo-1714729382668-7bc3bb261662?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGplYW5zfGVufDB8fDB8fHww",
+      "stock": 45,
+      "isTrending": false,
+      "createdAt": "2025-09-21T16:52:21.380Z",
+      "id": "2236"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "userId": 2,
+      "items": [
+        {
+          "productId": 1,
+          "quantity": 2,
+          "size": "M",
+          "color": "أبيض"
+        }
+      ],
+      "totalAmount": 300,
+      "status": "processing",
+      "orderType": "purchase",
+      "createdAt": "2024-01-25",
+      "notes": "طلب عاجل"
+    },
+    {
+      "id": "dd5f",
+      "userId": "1",
+      "items": [
+        {
+          "productId": "6",
+          "quantity": 3,
+          "size": "S",
+          "color": "أسود"
+        }
+      ],
+      "totalAmount": 540,
+      "status": "delivered",
+      "orderType": "purchase",
+      "createdAt": "2025-09-21"
+    },
+    {
+      "id": "c442",
+      "userId": "1",
+      "items": [
+        {
+          "productId": "2",
+          "quantity": 1,
+          "size": "32",
+          "color": "أسود"
+        }
+      ],
+      "totalAmount": 200,
+      "status": "cancelled",
+      "orderType": "purchase",
+      "createdAt": "2025-09-21"
+    },
+    {
+      "id": "adf0",
+      "userId": "2",
+      "items": [
+        {
+          "productId": "5",
+          "quantity": 1,
+          "size": "L",
+          "color": "أسود"
+        }
+      ],
+      "totalAmount": 120,
+      "status": "processing",
+      "orderType": "purchase",
+      "createdAt": "2025-09-21"
+    },
+    {
+      "id": "ff7a",
+      "userId": "1",
+      "items": [
+        {
+          "productId": "5",
+          "quantity": 1,
+          "size": "S",
+          "color": "أبيض"
+        }
+      ],
+      "totalAmount": 120,
+      "status": "pending",
+      "orderType": "purchase",
+      "createdAt": "2025-09-21"
+    }
+  ],
+  "manufacturingOrders": [
+    {
+      "id": "1",
+      "userId": 2,
+      "productName": "قميص مخصص",
+      "description": "قميص قطني بتصميم مخصص",
+      "quantity": 100,
+      "size": "M",
+      "color": "أزرق",
+      "fabricType": "قطن 100%",
+      "specialRequirements": "طباعة شعار الشركة",
+      "estimatedPrice": 8000,
+      "status": "in_production",
+      "createdAt": "2024-01-25",
+      "estimatedDelivery": "2024-02-15"
+    },
+    {
+      "id": "95a8",
+      "userId": "1",
+      "productName": "قميص",
+      "description": "قميص قطن",
+      "quantity": 100,
+      "size": "M",
+      "color": "ازرق",
+      "fabricType": "قطن 100%",
+      "specialRequirements": "",
+      "estimatedPrice": 5000,
+      "status": "cancelled",
+      "createdAt": "2025-09-20T19:33:08.985Z",
+      "estimatedDelivery": "2025-10-11T19:33:08.985Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "قمصان",
+      "description": "مجموعة متنوعة من القمصان للرجال والنساء"
+    },
+    {
+      "id": "2",
+      "name": "بناطيل",
+      "description": "بناطيل جينز وكلاسيكية"
+    },
+    {
+      "id": "3",
+      "name": "فساتين",
+      "description": "فساتين أنيقة للمناسبات المختلفة"
+    },
+    {
+      "id": "4",
+      "name": "جاكيتات",
+      "description": "جاكيتات شتوية وصيفية"
+    },
+    {
+      "id": "5",
+      "name": "تيشيرتات",
+      "description": "تيشيرتات مريحة للاستخدام اليومي"
+    }
+  ]
+}
